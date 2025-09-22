@@ -1,6 +1,6 @@
 <p align="center">
     <a href="https://pocketbase.io" target="_blank" rel="noopener">
-        <img src="https://i.imgur.com/5qimnm5.png" alt="PocketBase - 开源后端，一个文件" />
+        <img src="screanshort.png" alt="PocketBase - 开源后端，一个文件" />
     </a>
 </p>
 

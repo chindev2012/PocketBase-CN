@@ -28,18 +28,19 @@
 </script>
 
 <FullPage>
+
     {#if success}
         <div class="alert alert-success">
             <div class="icon"><i class="ri-checkbox-circle-line" /></div>
             <div class="content">
-                <p>请检查 <strong class="txt-nowrap">{email}</strong> 邮箱中的重置链接。</p>
+                <p>{@html t('check_inbox_reset_link', {email: `<strong class="txt-nowrap">${email}</strong>`})}</p>
             </div>
         </div>
     {:else}
         <form class="m-b-base" on:submit|preventDefault={submit}>
             <div class="content txt-center m-b-sm">
                 <h4 class="m-b-xs">{t('request_password_reset')}</h4>
-                <p>输入与您的账户关联的邮箱地址，我们将向您发送重置链接：</p>
+                <p>{t('request_password_reset_instructions')}</p>
             </div>
 
             <Field class="form-field required" name="email" let:uniqueId>
@@ -55,7 +56,7 @@
                 disabled={isLoading}
             >
                 <i class="ri-mail-send-line" />
-                <span class="txt">发送重置链接</span>
+                <span class="txt">{t('send_reset_link')}</span>
             </button>
         </form>
     {/if}

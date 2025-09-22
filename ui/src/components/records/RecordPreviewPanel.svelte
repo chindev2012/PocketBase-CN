@@ -5,6 +5,7 @@
     import CopyIcon from "@/components/base/CopyIcon.svelte";
     import FormattedDate from "@/components/base/FormattedDate.svelte";
     import RecordFieldValue from "@/components/records/RecordFieldValue.svelte";
+    import { t } from "@/i18n";
 
     export let collection;
 

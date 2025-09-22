@@ -28,7 +28,7 @@
                 newPassword,
                 newPasswordConfirm,
             );
-            addSuccessToast("已成功设置新的超级用户密码。");
+            addSuccessToast(t('successfully_set_new_superuser_password'));
             replace("/");
         } catch (err) {
             ApiClient.error(err);
@@ -39,12 +39,13 @@
 </script>
 
 <FullPage>
+
     <form class="m-b-base" on:submit|preventDefault={submit}>
         <div class="content txt-center m-b-sm">
             <h4 class="m-b-xs">
-                重置您的超级用户密码
+                {t('reset_your_superuser_password')}
                 {#if email}
-                    为 <strong class="txt-nowrap">{email}</strong>
+                    {@html t('for_email', {email: `<strong class="txt-nowrap">${email}</strong>`})}
                 {/if}
             </h4>
         </div>

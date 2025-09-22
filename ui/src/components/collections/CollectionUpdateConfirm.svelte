@@ -2,6 +2,7 @@
     import { createEventDispatcher, tick } from "svelte";
     import ApiClient from "@/utils/ApiClient";
     import OverlayPanel from "@/components/base/OverlayPanel.svelte";
+    import { t } from "@/i18n";
 
     const dispatch = createEventDispatcher();
 

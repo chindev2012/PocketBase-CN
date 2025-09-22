@@ -4,9 +4,10 @@
     import FieldLabel from "@/components/records/fields/FieldLabel.svelte";
     import { slide } from "svelte/transition";
 
-    export let original;
     export let field;
     export let value = undefined;
+    // original is kept for external reference, even though it's not used internally
+    export const original = undefined;
 
     let mapComponent;
     let isMapComponentLoading = false;

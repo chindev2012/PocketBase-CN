@@ -128,7 +128,7 @@
 
     <svelte:fragment slot="footer">
         <button type="button" class="btn btn-transparent" disabled={isSaving} on:click={hide}>
-            <span class="txt">Cancel</span>
+            <span class="txt">{t('cancel')}</span>
         </button>
         <button
             type="submit"
@@ -137,7 +137,7 @@
             class:btn-loading={isSaving}
             disabled={!hasChanges || isSaving}
         >
-            <span class="txt">Save changes</span>
+            <span class="txt">{t('save_changes')}</span>
         </button>
     </svelte:fragment>
 </OverlayPanel>

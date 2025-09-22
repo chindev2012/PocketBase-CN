@@ -2,6 +2,7 @@
     import tooltip from "@/actions/tooltip";
     import RecordInfoContent from "@/components/records/RecordInfoContent.svelte";
     import CommonHelper from "@/utils/CommonHelper";
+    import { t } from "@/i18n";
 
     export let record;
 

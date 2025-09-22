@@ -1,6 +1,7 @@
 /.vscode/
 .idea
-
+/ui/dist/
+/ui/node_modules/
 .DS_Store
 
 # goreleaser builds folder
